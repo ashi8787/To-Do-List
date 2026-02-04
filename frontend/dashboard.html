@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <span class="logo">TodoApp</span>
+  <ul>
+    <a href ="#"></a><li onclick="showSection('home')">Home</li></a>
+   <a href ="#"></a><li onclick="showSection('report')">Report</li></a>
+    <a href ="#"></a><li onclick="showSection('profile')">Profile</li></a>
+    <a href ="#"></a><li onclick="logout()">Logout</li></a>
+  </ul>
+</div>
+
+<!-- Home -->
+<div id="home" class="section">
+  <h2>My Todos</h2>
+
+  <div class="todo-row">
+    <input type="text" id="todoInput" placeholder="Enter todo">
+    <button id="addBtn" onclick="addTodo()">Add</button>
+  </div>
+
+  <ul id="todoList"></ul>
+</div>
+
+<!-- Report -->
+<div id="report" class="section hidden">
+  <h2>Report</h2>
+  <p>Todo statistics will come here</p>
+</div>
+
+<!-- Profile -->
+<div id="profile" class="section hidden">
+  <h2>Profile</h2>
+  <p>User Profile Details</p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
